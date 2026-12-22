@@ -1,0 +1,1218 @@
+{
+  "source_dataset": "POLAR (Posture-Level Action Recognition Dataset)",
+  "citation": "Ma, W., & Liang, S. (2021). Mendeley Data, V1, doi:10.17632/hvnsh7rwz7.1",
+  "mirror_url": "https://huggingface.co/datasets/sayantan47/POLAR-Posture-Level-Action-Recognition-Dataset/resolve/main/cropped.zip",
+  "seed": 42,
+  "filters": {
+    "min_width": 110,
+    "min_height": 190,
+    "min_sharpness": 40.0,
+    "min_zip_bytes": 12000
+  },
+  "downloaded": {
+    "standing": [
+      {
+        "file": "standing_001_crop_p1_31414_person0.jpg",
+        "source_entry": "train/standing/crop_p1_31414_person0.jpg",
+        "md5": "7e1af75043f35a94b35dda8d882de6a0",
+        "bytes": 13498
+      },
+      {
+        "file": "standing_002_crop_p1_09687_person0.jpg",
+        "source_entry": "train/standing/crop_p1_09687_person0.jpg",
+        "md5": "d42ffcbb40176ba94457820a44cfdc0f",
+        "bytes": 17641
+      },
+      {
+        "file": "standing_003_crop_p1_14664_person0.jpg",
+        "source_entry": "train/standing/crop_p1_14664_person0.jpg",
+        "md5": "410ad94ed9e85e3680f3bee385de42aa",
+        "bytes": 12243
+      },
+      {
+        "file": "standing_004_crop_p1_02973_person0.jpg",
+        "source_entry": "val/standing/crop_p1_02973_person0.jpg",
+        "md5": "b8411b152ceac1dc922d85ba3bf22053",
+        "bytes": 30768
+      },
+      {
+        "file": "standing_005_crop_p1_29309_person0.jpg",
+        "source_entry": "val/standing/crop_p1_29309_person0.jpg",
+        "md5": "e0c528f72b217c55382f11a3bcfef99f",
+        "bytes": 14066
+      },
+      {
+        "file": "standing_006_crop_p1_19874_person0.jpg",
+        "source_entry": "train/standing/crop_p1_19874_person0.jpg",
+        "md5": "279fbcb047b666dd8127e388da4a4d9e",
+        "bytes": 16871
+      },
+      {
+        "file": "standing_007_crop_p1_10926_person0.jpg",
+        "source_entry": "train/standing/crop_p1_10926_person0.jpg",
+        "md5": "3fdd6b28ac83a0289d98fd8140b4b6e9",
+        "bytes": 20068
+      },
+      {
+        "file": "standing_008_crop_p1_06479_person0.jpg",
+        "source_entry": "train/standing/crop_p1_06479_person0.jpg",
+        "md5": "21f3248b24ca3a083925afe8287aafe7",
+        "bytes": 12760
+      },
+      {
+        "file": "standing_009_crop_p1_05337_person0.jpg",
+        "source_entry": "train/standing/crop_p1_05337_person0.jpg",
+        "md5": "105492ccefa3267423c40e52b4bc7314",
+        "bytes": 36752
+      },
+      {
+        "file": "standing_010_crop_p1_28613_person0.jpg",
+        "source_entry": "train/standing/crop_p1_28613_person0.jpg",
+        "md5": "af46ff3f254633aec3058022f92fb382",
+        "bytes": 24104
+      },
+      {
+        "file": "standing_011_crop_p1_01019_person0.jpg",
+        "source_entry": "train/standing/crop_p1_01019_person0.jpg",
+        "md5": "d6e86178edb39e2986aa7212560070bf",
+        "bytes": 13662
+      },
+      {
+        "file": "standing_012_crop_p1_07783_person0.jpg",
+        "source_entry": "train/standing/crop_p1_07783_person0.jpg",
+        "md5": "fa7804b90fcffb708a337f235f4f06b8",
+        "bytes": 16879
+      },
+      {
+        "file": "standing_013_crop_p1_19665_person0.jpg",
+        "source_entry": "val/standing/crop_p1_19665_person0.jpg",
+        "md5": "f721a09ae6b18b09226931cc0aee7dd5",
+        "bytes": 18843
+      },
+      {
+        "file": "standing_014_crop_p1_08343_person0.jpg",
+        "source_entry": "test/standing/crop_p1_08343_person0.jpg",
+        "md5": "7fb0fc2f97d0455bd2ca334199768db5",
+        "bytes": 19276
+      },
+      {
+        "file": "standing_015_crop_p1_00921_person0.jpg",
+        "source_entry": "train/standing/crop_p1_00921_person0.jpg",
+        "md5": "7146e27ede9b5c054c97579bdd84b0da",
+        "bytes": 15272
+      },
+      {
+        "file": "standing_016_crop_p1_11946_person0.jpg",
+        "source_entry": "train/standing/crop_p1_11946_person0.jpg",
+        "md5": "aca455a0cf4649f2ed6126b839871f65",
+        "bytes": 18942
+      },
+      {
+        "file": "standing_017_crop_p1_23570_person0.jpg",
+        "source_entry": "train/standing/crop_p1_23570_person0.jpg",
+        "md5": "fa79350e79a4bb539bddfc4bb2249752",
+        "bytes": 25346
+      },
+      {
+        "file": "standing_018_crop_p1_10002_person0.jpg",
+        "source_entry": "val/standing/crop_p1_10002_person0.jpg",
+        "md5": "0d49f82d419d9344c033beb1b6c3b9df",
+        "bytes": 20670
+      },
+      {
+        "file": "standing_019_crop_p1_11919_person0.jpg",
+        "source_entry": "train/standing/crop_p1_11919_person0.jpg",
+        "md5": "a5a8a31b3d9c89c9ea754cd606d338db",
+        "bytes": 21210
+      },
+      {
+        "file": "standing_020_crop_p1_00244_person0.jpg",
+        "source_entry": "train/standing/crop_p1_00244_person0.jpg",
+        "md5": "bf47aa6c890d76108fbcd1d71be7edde",
+        "bytes": 16169
+      },
+      {
+        "file": "standing_021_crop_p1_15342_person0.jpg",
+        "source_entry": "train/standing/crop_p1_15342_person0.jpg",
+        "md5": "a1396787e98caf7fd8ade550fb074b61",
+        "bytes": 20669
+      },
+      {
+        "file": "standing_022_crop_p1_06349_person0.jpg",
+        "source_entry": "val/standing/crop_p1_06349_person0.jpg",
+        "md5": "8df4f53df066b203160aed288b9f0e8e",
+        "bytes": 19978
+      },
+      {
+        "file": "standing_023_crop_p1_13860_person0.jpg",
+        "source_entry": "train/standing/crop_p1_13860_person0.jpg",
+        "md5": "bd64fe5e12ae5446dfd0e5dfbbe59792",
+        "bytes": 31624
+      },
+      {
+        "file": "standing_024_crop_p1_13842_person0.jpg",
+        "source_entry": "train/standing/crop_p1_13842_person0.jpg",
+        "md5": "e0b4c959f50900fa34d2afe765cedf01",
+        "bytes": 16177
+      },
+      {
+        "file": "standing_025_crop_p1_01520_person0.jpg",
+        "source_entry": "train/standing/crop_p1_01520_person0.jpg",
+        "md5": "7c9f01fd7c5fd39fca253253a31d1896",
+        "bytes": 19508
+      },
+      {
+        "file": "standing_026_crop_p1_03838_person0.jpg",
+        "source_entry": "train/standing/crop_p1_03838_person0.jpg",
+        "md5": "356534be07fec26692a7cc33f05090b9",
+        "bytes": 17023
+      },
+      {
+        "file": "standing_027_crop_p1_26752_person0.jpg",
+        "source_entry": "train/standing/crop_p1_26752_person0.jpg",
+        "md5": "3f59bb07cdf530285ca883a7f01b363b",
+        "bytes": 20109
+      },
+      {
+        "file": "standing_028_crop_p1_08251_person0.jpg",
+        "source_entry": "train/standing/crop_p1_08251_person0.jpg",
+        "md5": "682435ee3b23b05a965a491216341eb6",
+        "bytes": 13476
+      },
+      {
+        "file": "standing_029_crop_p1_34366_person0.jpg",
+        "source_entry": "val/standing/crop_p1_34366_person0.jpg",
+        "md5": "7d3777dece6611b26be75d9adbee9ef7",
+        "bytes": 12513
+      },
+      {
+        "file": "standing_030_crop_p1_13371_person0.jpg",
+        "source_entry": "train/standing/crop_p1_13371_person0.jpg",
+        "md5": "77be7af1df2cece13270397adbf2005e",
+        "bytes": 16405
+      },
+      {
+        "file": "standing_031_crop_p1_23568_person0.jpg",
+        "source_entry": "train/standing/crop_p1_23568_person0.jpg",
+        "md5": "881270f7bee3c4a24459f1b82535dda3",
+        "bytes": 16175
+      },
+      {
+        "file": "standing_032_crop_p1_02968_person0.jpg",
+        "source_entry": "train/standing/crop_p1_02968_person0.jpg",
+        "md5": "0b714aaaa54714bb8de919c10e010d4d",
+        "bytes": 12018
+      },
+      {
+        "file": "standing_033_crop_p1_12759_person0.jpg",
+        "source_entry": "train/standing/crop_p1_12759_person0.jpg",
+        "md5": "6dba429d105267b046aea4210413a4d4",
+        "bytes": 27059
+      },
+      {
+        "file": "standing_034_crop_p1_27055_person0.jpg",
+        "source_entry": "train/standing/crop_p1_27055_person0.jpg",
+        "md5": "c1337de6634007e42d7ce6c30b0c039e",
+        "bytes": 15479
+      },
+      {
+        "file": "standing_035_crop_p1_14239_person0.jpg",
+        "source_entry": "train/standing/crop_p1_14239_person0.jpg",
+        "md5": "89e090f336024e4672d2b6215a545f75",
+        "bytes": 12405
+      },
+      {
+        "file": "standing_036_crop_p1_25152_person0.jpg",
+        "source_entry": "test/standing/crop_p1_25152_person0.jpg",
+        "md5": "6f905a54fd90070c8b52281692f49094",
+        "bytes": 16435
+      },
+      {
+        "file": "standing_037_crop_p1_17568_person0.jpg",
+        "source_entry": "test/standing/crop_p1_17568_person0.jpg",
+        "md5": "902991004bcab68e7d96c8182b0a1409",
+        "bytes": 21041
+      },
+      {
+        "file": "standing_038_crop_p1_12634_person0.jpg",
+        "source_entry": "train/standing/crop_p1_12634_person0.jpg",
+        "md5": "09de8e139e69d8a6daa3c608cf15e354",
+        "bytes": 30855
+      },
+      {
+        "file": "standing_039_crop_p1_09621_person0.jpg",
+        "source_entry": "test/standing/crop_p1_09621_person0.jpg",
+        "md5": "eb408814ca7856633008142b9d573eec",
+        "bytes": 39777
+      },
+      {
+        "file": "standing_040_crop_p1_13200_person0.jpg",
+        "source_entry": "train/standing/crop_p1_13200_person0.jpg",
+        "md5": "0f0d954abf0e3a40c71737a23434fc93",
+        "bytes": 13525
+      },
+      {
+        "file": "standing_041_crop_p1_04766_person0.jpg",
+        "source_entry": "val/standing/crop_p1_04766_person0.jpg",
+        "md5": "8150e59af32f12ff820b43b3ad8f9495",
+        "bytes": 39704
+      },
+      {
+        "file": "standing_042_crop_p1_26153_person0.jpg",
+        "source_entry": "train/standing/crop_p1_26153_person0.jpg",
+        "md5": "243f0818b2ddc35d635debb3f497c14c",
+        "bytes": 15399
+      },
+      {
+        "file": "standing_043_crop_p1_16507_person0.jpg",
+        "source_entry": "train/standing/crop_p1_16507_person0.jpg",
+        "md5": "43137732b5efba16114b939f57128233",
+        "bytes": 17705
+      },
+      {
+        "file": "standing_044_crop_p1_03493_person0.jpg",
+        "source_entry": "train/standing/crop_p1_03493_person0.jpg",
+        "md5": "2899e8f6d2b7e42030019a8f8cdc080b",
+        "bytes": 12633
+      },
+      {
+        "file": "standing_045_crop_p1_12199_person0.jpg",
+        "source_entry": "train/standing/crop_p1_12199_person0.jpg",
+        "md5": "53d0281773be262e47903bb17430c070",
+        "bytes": 22227
+      },
+      {
+        "file": "standing_046_crop_p1_06675_person0.jpg",
+        "source_entry": "train/standing/crop_p1_06675_person0.jpg",
+        "md5": "d8b277b553a6020712d753b7035b2e02",
+        "bytes": 44562
+      },
+      {
+        "file": "standing_047_crop_p1_00090_person0.jpg",
+        "source_entry": "val/standing/crop_p1_00090_person0.jpg",
+        "md5": "9128ed64426d603f205610dc01913232",
+        "bytes": 20814
+      },
+      {
+        "file": "standing_048_crop_p1_04604_person0.jpg",
+        "source_entry": "val/standing/crop_p1_04604_person0.jpg",
+        "md5": "adfc3b54b6d084664343c80174ba5405",
+        "bytes": 14585
+      },
+      {
+        "file": "standing_049_crop_p1_28300_person0.jpg",
+        "source_entry": "train/standing/crop_p1_28300_person0.jpg",
+        "md5": "4349fcf2b5a3c1d0a79700d5dd6e9083",
+        "bytes": 31654
+      },
+      {
+        "file": "standing_050_crop_p1_23790_person0.jpg",
+        "source_entry": "test/standing/crop_p1_23790_person0.jpg",
+        "md5": "a6e204f7fbf80b8b8f03bd9e327ee821",
+        "bytes": 31253
+      },
+      {
+        "file": "standing_051_crop_p1_19909_person0.jpg",
+        "source_entry": "test/standing/crop_p1_19909_person0.jpg",
+        "md5": "e69f608df020b1659367f0eba2f2885c",
+        "bytes": 37164
+      },
+      {
+        "file": "standing_052_crop_p1_09932_person0.jpg",
+        "source_entry": "val/standing/crop_p1_09932_person0.jpg",
+        "md5": "6788c63d44ca499fc18432a07a325125",
+        "bytes": 21383
+      },
+      {
+        "file": "standing_053_crop_p1_06504_person0.jpg",
+        "source_entry": "train/standing/crop_p1_06504_person0.jpg",
+        "md5": "9a98bc41b83709202b89861ec0ddd8b9",
+        "bytes": 21055
+      },
+      {
+        "file": "standing_054_crop_p1_06161_person0.jpg",
+        "source_entry": "test/standing/crop_p1_06161_person0.jpg",
+        "md5": "67eeda8549edf3f1d500ad63ec3f24ce",
+        "bytes": 25243
+      },
+      {
+        "file": "standing_055_crop_p1_26856_person0.jpg",
+        "source_entry": "train/standing/crop_p1_26856_person0.jpg",
+        "md5": "dca136e2ad33cad141e74afa37fdd7f1",
+        "bytes": 14068
+      },
+      {
+        "file": "standing_056_crop_p1_11176_person0.jpg",
+        "source_entry": "train/standing/crop_p1_11176_person0.jpg",
+        "md5": "81b4970166ed65cdcc1f6dc03e49b47b",
+        "bytes": 20329
+      },
+      {
+        "file": "standing_057_crop_p1_19247_person0.jpg",
+        "source_entry": "val/standing/crop_p1_19247_person0.jpg",
+        "md5": "28a2f10fbbb613ceb77fd4327e5d8741",
+        "bytes": 12583
+      },
+      {
+        "file": "standing_058_crop_p1_12398_person0.jpg",
+        "source_entry": "train/standing/crop_p1_12398_person0.jpg",
+        "md5": "2762a33cf45574b2119f6ab0dedac72d",
+        "bytes": 13701
+      },
+      {
+        "file": "standing_059_crop_p1_28924_person0.jpg",
+        "source_entry": "train/standing/crop_p1_28924_person0.jpg",
+        "md5": "8df7170a5326558ab132d8de18cd08a7",
+        "bytes": 12608
+      },
+      {
+        "file": "standing_060_crop_p1_10301_person0.jpg",
+        "source_entry": "train/standing/crop_p1_10301_person0.jpg",
+        "md5": "e342719fbfe8e4bcee854c7bdf9a3597",
+        "bytes": 14061
+      },
+      {
+        "file": "standing_061_crop_p1_15035_person0.jpg",
+        "source_entry": "train/standing/crop_p1_15035_person0.jpg",
+        "md5": "210b3474ac263e1b65c0fab48cd9e753",
+        "bytes": 18197
+      },
+      {
+        "file": "standing_062_crop_p1_13542_person0.jpg",
+        "source_entry": "val/standing/crop_p1_13542_person0.jpg",
+        "md5": "6c08575047c13f31156f9a4c06107619",
+        "bytes": 20652
+      },
+      {
+        "file": "standing_063_crop_p1_00396_person0.jpg",
+        "source_entry": "train/standing/crop_p1_00396_person0.jpg",
+        "md5": "d4770e0fac9422b85e3604aeaa5473cf",
+        "bytes": 56841
+      },
+      {
+        "file": "standing_064_crop_p1_21754_person0.jpg",
+        "source_entry": "train/standing/crop_p1_21754_person0.jpg",
+        "md5": "3507157032c732801bf1e07f1d1e7383",
+        "bytes": 14958
+      },
+      {
+        "file": "standing_065_crop_p1_22439_person0.jpg",
+        "source_entry": "train/standing/crop_p1_22439_person0.jpg",
+        "md5": "8c2a3ce0a5b0ae40db66d5c0ce0a86e7",
+        "bytes": 19718
+      },
+      {
+        "file": "standing_066_crop_p1_08790_person0.jpg",
+        "source_entry": "train/standing/crop_p1_08790_person0.jpg",
+        "md5": "33255859cc4c7483f5467c6cf1144b74",
+        "bytes": 25137
+      },
+      {
+        "file": "standing_067_crop_p1_19621_person0.jpg",
+        "source_entry": "val/standing/crop_p1_19621_person0.jpg",
+        "md5": "a7ef4c214b061855c184786288237de6",
+        "bytes": 61807
+      },
+      {
+        "file": "standing_068_crop_p1_20602_person0.jpg",
+        "source_entry": "test/standing/crop_p1_20602_person0.jpg",
+        "md5": "9d8ecfe1e3aad432f72d133abaa23446",
+        "bytes": 15900
+      },
+      {
+        "file": "standing_069_crop_p1_10848_person0.jpg",
+        "source_entry": "train/standing/crop_p1_10848_person0.jpg",
+        "md5": "e022fad0a7d7f42f78cc4438c7ed9493",
+        "bytes": 34740
+      },
+      {
+        "file": "standing_070_crop_p1_12652_person0.jpg",
+        "source_entry": "train/standing/crop_p1_12652_person0.jpg",
+        "md5": "6b41bd0e7a4de7d484c00ec58adcfe1b",
+        "bytes": 18695
+      },
+      {
+        "file": "standing_071_crop_p1_21680_person0.jpg",
+        "source_entry": "train/standing/crop_p1_21680_person0.jpg",
+        "md5": "a3c18516d324dcee00b9c235c58c626f",
+        "bytes": 37457
+      },
+      {
+        "file": "standing_072_crop_p1_10252_person0.jpg",
+        "source_entry": "train/standing/crop_p1_10252_person0.jpg",
+        "md5": "31fe319fc358d340b53a4cb9732c1c04",
+        "bytes": 20895
+      },
+      {
+        "file": "standing_073_crop_p1_17379_person0.jpg",
+        "source_entry": "test/standing/crop_p1_17379_person0.jpg",
+        "md5": "848452d268b1409579b9ffd0ac2a38c0",
+        "bytes": 14340
+      },
+      {
+        "file": "standing_074_crop_p1_18164_person0.jpg",
+        "source_entry": "train/standing/crop_p1_18164_person0.jpg",
+        "md5": "972a8d9d6a2d2b17a1b0cafb35adf21a",
+        "bytes": 16678
+      },
+      {
+        "file": "standing_075_crop_p1_19151_person0.jpg",
+        "source_entry": "train/standing/crop_p1_19151_person0.jpg",
+        "md5": "1bafd91291d1d56ab521fd5f407af608",
+        "bytes": 13584
+      },
+      {
+        "file": "standing_076_crop_p1_11488_person0.jpg",
+        "source_entry": "val/standing/crop_p1_11488_person0.jpg",
+        "md5": "50c9ff5b39ab09c9158bfdc001c4de13",
+        "bytes": 12902
+      },
+      {
+        "file": "standing_077_crop_p1_10392_person0.jpg",
+        "source_entry": "train/standing/crop_p1_10392_person0.jpg",
+        "md5": "a7c795438c16a1fd84abb5fdcf723f79",
+        "bytes": 16573
+      },
+      {
+        "file": "standing_078_crop_p1_22008_person0.jpg",
+        "source_entry": "val/standing/crop_p1_22008_person0.jpg",
+        "md5": "2a00854bc1af7089072192b0c3b9abd0",
+        "bytes": 12765
+      },
+      {
+        "file": "standing_079_crop_p1_04556_person0.jpg",
+        "source_entry": "train/standing/crop_p1_04556_person0.jpg",
+        "md5": "78a9d9ca8de7c34d496f23b067da58f8",
+        "bytes": 18542
+      },
+      {
+        "file": "standing_080_crop_p1_14174_person0.jpg",
+        "source_entry": "train/standing/crop_p1_14174_person0.jpg",
+        "md5": "997c45fd58af9b48d555ec2b8a9e2774",
+        "bytes": 14187
+      },
+      {
+        "file": "standing_081_crop_p1_00658_person0.jpg",
+        "source_entry": "train/standing/crop_p1_00658_person0.jpg",
+        "md5": "c706aa7205a594bae95dba81711ac6ae",
+        "bytes": 18425
+      },
+      {
+        "file": "standing_082_crop_p1_20353_person0.jpg",
+        "source_entry": "train/standing/crop_p1_20353_person0.jpg",
+        "md5": "64b67f96d2f062b1d50a1aab8384bddc",
+        "bytes": 13278
+      },
+      {
+        "file": "standing_083_crop_p1_19160_person0.jpg",
+        "source_entry": "train/standing/crop_p1_19160_person0.jpg",
+        "md5": "ddd4e5545255d99a3c970c177905ce53",
+        "bytes": 22182
+      },
+      {
+        "file": "standing_084_crop_p1_02873_person0.jpg",
+        "source_entry": "train/standing/crop_p1_02873_person0.jpg",
+        "md5": "2c4e4bbcfe6260982e7c4fdee9b62eff",
+        "bytes": 27961
+      },
+      {
+        "file": "standing_085_crop_p1_22081_person0.jpg",
+        "source_entry": "train/standing/crop_p1_22081_person0.jpg",
+        "md5": "537b760acf2f5150a72486609679b279",
+        "bytes": 18673
+      },
+      {
+        "file": "standing_086_crop_p1_13770_person0.jpg",
+        "source_entry": "train/standing/crop_p1_13770_person0.jpg",
+        "md5": "3c108183d665ea1e831a62ab5ba1ee68",
+        "bytes": 17628
+      },
+      {
+        "file": "standing_087_crop_p1_14468_person0.jpg",
+        "source_entry": "train/standing/crop_p1_14468_person0.jpg",
+        "md5": "d3ceafc216c6a0fe496e1384cbe568ee",
+        "bytes": 16582
+      },
+      {
+        "file": "standing_088_crop_p1_04917_person0.jpg",
+        "source_entry": "val/standing/crop_p1_04917_person0.jpg",
+        "md5": "10dec993c0d3c42e8e0ec16d4b608c5c",
+        "bytes": 25802
+      },
+      {
+        "file": "standing_089_crop_p1_31620_person0.jpg",
+        "source_entry": "train/standing/crop_p1_31620_person0.jpg",
+        "md5": "c50115f660044e14ae61949cc17c711a",
+        "bytes": 12092
+      },
+      {
+        "file": "standing_090_crop_p1_19788_person0.jpg",
+        "source_entry": "test/standing/crop_p1_19788_person0.jpg",
+        "md5": "3529d273b313ffa4933af6039d389e21",
+        "bytes": 12967
+      },
+      {
+        "file": "standing_091_crop_p1_11131_person0.jpg",
+        "source_entry": "test/standing/crop_p1_11131_person0.jpg",
+        "md5": "a88ad8a64e3dc1fe8e2e02e767c93d55",
+        "bytes": 18965
+      },
+      {
+        "file": "standing_092_crop_p1_19212_person0.jpg",
+        "source_entry": "val/standing/crop_p1_19212_person0.jpg",
+        "md5": "f5444b01fcf9e25615cb1aa10bc4aec3",
+        "bytes": 14517
+      },
+      {
+        "file": "standing_093_crop_p1_19341_person0.jpg",
+        "source_entry": "test/standing/crop_p1_19341_person0.jpg",
+        "md5": "821e63507d4231e189e832127f1ad925",
+        "bytes": 20576
+      },
+      {
+        "file": "standing_094_crop_p1_07947_person0.jpg",
+        "source_entry": "train/standing/crop_p1_07947_person0.jpg",
+        "md5": "2d9f7e275e38dcc7964cbc2e0d352f64",
+        "bytes": 25323
+      },
+      {
+        "file": "standing_095_crop_p1_14598_person0.jpg",
+        "source_entry": "train/standing/crop_p1_14598_person0.jpg",
+        "md5": "a702949334260d248c0cb029bad43de2",
+        "bytes": 24442
+      },
+      {
+        "file": "standing_096_crop_p1_20856_person0.jpg",
+        "source_entry": "train/standing/crop_p1_20856_person0.jpg",
+        "md5": "57f60ddc9403794403baecdea2740fa1",
+        "bytes": 12651
+      },
+      {
+        "file": "standing_097_crop_p1_26433_person0.jpg",
+        "source_entry": "test/standing/crop_p1_26433_person0.jpg",
+        "md5": "846d560514122c9164e5add598f2254c",
+        "bytes": 19628
+      },
+      {
+        "file": "standing_098_crop_p1_02294_person0.jpg",
+        "source_entry": "train/standing/crop_p1_02294_person0.jpg",
+        "md5": "4e2fc807305f66b6e4a678a537be4e8c",
+        "bytes": 14540
+      },
+      {
+        "file": "standing_099_crop_p1_20737_person0.jpg",
+        "source_entry": "train/standing/crop_p1_20737_person0.jpg",
+        "md5": "64fcd6f8c89d82e258d289058bcefa25",
+        "bytes": 17794
+      },
+      {
+        "file": "standing_100_crop_p1_19945_person0.jpg",
+        "source_entry": "test/standing/crop_p1_19945_person0.jpg",
+        "md5": "b2328fc85e57a16615a05ca0312f57d6",
+        "bytes": 21087
+      }
+    ],
+    "walking": [
+      {
+        "file": "walking_001_crop_p1_29495_person0.jpg",
+        "source_entry": "train/walking/crop_p1_29495_person0.jpg",
+        "md5": "0ff5538744b44d082c92cc86716a1186",
+        "bytes": 14130
+      },
+      {
+        "file": "walking_002_crop_p1_31273_person0.jpg",
+        "source_entry": "test/walking/crop_p1_31273_person0.jpg",
+        "md5": "0735a2fc9ee67c338704f21a327b42a8",
+        "bytes": 16558
+      },
+      {
+        "file": "walking_003_crop_p1_13761_person0.jpg",
+        "source_entry": "train/walking/crop_p1_13761_person0.jpg",
+        "md5": "496ecbd4e5fadaf4c54a461d682ed9ab",
+        "bytes": 19460
+      },
+      {
+        "file": "walking_004_crop_p1_24075_person0.jpg",
+        "source_entry": "train/walking/crop_p1_24075_person0.jpg",
+        "md5": "1c189170a4f592d0f8e7f3c2813b00eb",
+        "bytes": 19257
+      },
+      {
+        "file": "walking_005_crop_p1_12386_person0.jpg",
+        "source_entry": "val/walking/crop_p1_12386_person0.jpg",
+        "md5": "bf0e91e10a42428036375618ccc0baab",
+        "bytes": 24044
+      },
+      {
+        "file": "walking_006_crop_p1_25706_person0.jpg",
+        "source_entry": "val/walking/crop_p1_25706_person0.jpg",
+        "md5": "fcc2ea71efebf81936a61a7109f18562",
+        "bytes": 16453
+      },
+      {
+        "file": "walking_007_crop_p1_22293_person0.jpg",
+        "source_entry": "test/walking/crop_p1_22293_person0.jpg",
+        "md5": "50e1e41bc53aa4f115b85f2ce39f6155",
+        "bytes": 17070
+      },
+      {
+        "file": "walking_008_crop_p1_07146_person0.jpg",
+        "source_entry": "train/walking/crop_p1_07146_person0.jpg",
+        "md5": "23c6eefa78be80e2475a11b98b626ce2",
+        "bytes": 13809
+      },
+      {
+        "file": "walking_009_crop_p1_11270_person0.jpg",
+        "source_entry": "train/walking/crop_p1_11270_person0.jpg",
+        "md5": "ea805997b9cbc72733d31c533f7a01fd",
+        "bytes": 23456
+      },
+      {
+        "file": "walking_010_crop_p1_26328_person0.jpg",
+        "source_entry": "train/walking/crop_p1_26328_person0.jpg",
+        "md5": "4214c7c10772d10f6b07fdd61667d319",
+        "bytes": 14428
+      },
+      {
+        "file": "walking_011_crop_p1_32249_person0.jpg",
+        "source_entry": "train/walking/crop_p1_32249_person0.jpg",
+        "md5": "271a3f0053cf30866dc0b39051ffdba4",
+        "bytes": 15161
+      },
+      {
+        "file": "walking_012_crop_p1_09994_person0.jpg",
+        "source_entry": "val/walking/crop_p1_09994_person0.jpg",
+        "md5": "356df6f16ebf107b8833a0b6a0f6def1",
+        "bytes": 17589
+      },
+      {
+        "file": "walking_013_crop_p1_17939_person0.jpg",
+        "source_entry": "train/walking/crop_p1_17939_person0.jpg",
+        "md5": "c9d91cb4f76b1b7bc2e3aa80d30f2160",
+        "bytes": 25476
+      },
+      {
+        "file": "walking_014_crop_p1_08139_person0.jpg",
+        "source_entry": "test/walking/crop_p1_08139_person0.jpg",
+        "md5": "4c064905ecf3bfc8867ec1ca22a238cd",
+        "bytes": 15070
+      },
+      {
+        "file": "walking_015_crop_p1_33548_person0.jpg",
+        "source_entry": "train/walking/crop_p1_33548_person0.jpg",
+        "md5": "5084c7d2134b9a1f0c201d6f34543ee2",
+        "bytes": 17269
+      },
+      {
+        "file": "walking_016_crop_p1_23104_person0.jpg",
+        "source_entry": "train/walking/crop_p1_23104_person0.jpg",
+        "md5": "d47cfd1d7980d28b69b9e141e159517f",
+        "bytes": 17826
+      },
+      {
+        "file": "walking_017_crop_p1_24193_person0.jpg",
+        "source_entry": "train/walking/crop_p1_24193_person0.jpg",
+        "md5": "f2ac3b01ac69216ec8324f5ace935ada",
+        "bytes": 17763
+      },
+      {
+        "file": "walking_018_crop_p1_19372_person0.jpg",
+        "source_entry": "test/walking/crop_p1_19372_person0.jpg",
+        "md5": "e5d4c5abc8ef7f108c492cb1e1a26d3e",
+        "bytes": 17460
+      },
+      {
+        "file": "walking_019_crop_p1_05874_person0.jpg",
+        "source_entry": "train/walking/crop_p1_05874_person0.jpg",
+        "md5": "f70e2686c7c369cee0dfd1cf5c5b0998",
+        "bytes": 17511
+      },
+      {
+        "file": "walking_020_crop_p1_29565_person0.jpg",
+        "source_entry": "train/walking/crop_p1_29565_person0.jpg",
+        "md5": "684784ae858bc6bd67bc9498a827ec4e",
+        "bytes": 13695
+      },
+      {
+        "file": "walking_021_crop_p1_24674_person0.jpg",
+        "source_entry": "train/walking/crop_p1_24674_person0.jpg",
+        "md5": "9b922e6c20f3a64c044f932bbffcca3d",
+        "bytes": 12370
+      },
+      {
+        "file": "walking_022_crop_p1_09120_person0.jpg",
+        "source_entry": "test/walking/crop_p1_09120_person0.jpg",
+        "md5": "060e6262b2436cb58ce11de2ba8a8162",
+        "bytes": 12021
+      },
+      {
+        "file": "walking_023_crop_p1_17113_person0.jpg",
+        "source_entry": "val/walking/crop_p1_17113_person0.jpg",
+        "md5": "6fba9049846e57b4710362e667023a5c",
+        "bytes": 19520
+      },
+      {
+        "file": "walking_024_crop_p1_13711_person0.jpg",
+        "source_entry": "train/walking/crop_p1_13711_person0.jpg",
+        "md5": "a5ad0280b4fc66ee9d4ced6992bf65ec",
+        "bytes": 14588
+      },
+      {
+        "file": "walking_025_crop_p1_01317_person0.jpg",
+        "source_entry": "test/walking/crop_p1_01317_person0.jpg",
+        "md5": "fd49ff21b802f0beb55c775239610d2a",
+        "bytes": 13370
+      },
+      {
+        "file": "walking_026_crop_p1_21682_person0.jpg",
+        "source_entry": "train/walking/crop_p1_21682_person0.jpg",
+        "md5": "b375d0d84978498a9827eba782fd30e9",
+        "bytes": 14583
+      },
+      {
+        "file": "walking_027_crop_p1_04177_person0.jpg",
+        "source_entry": "test/walking/crop_p1_04177_person0.jpg",
+        "md5": "2fb3b76109d1df7e44bbecd56642cd6e",
+        "bytes": 13939
+      },
+      {
+        "file": "walking_028_crop_p1_18678_person0.jpg",
+        "source_entry": "val/walking/crop_p1_18678_person0.jpg",
+        "md5": "e75f8ac22c296212f8c00eb34e3cc549",
+        "bytes": 14813
+      },
+      {
+        "file": "walking_029_crop_p1_29271_person0.jpg",
+        "source_entry": "train/walking/crop_p1_29271_person0.jpg",
+        "md5": "2af4e2a85ac8d175043c0e703b8c7bb5",
+        "bytes": 18194
+      },
+      {
+        "file": "walking_030_crop_p1_22530_person0.jpg",
+        "source_entry": "train/walking/crop_p1_22530_person0.jpg",
+        "md5": "6bb9b9a6ee07d780aecd4b584ebf1149",
+        "bytes": 14488
+      },
+      {
+        "file": "walking_031_crop_p1_17593_person0.jpg",
+        "source_entry": "test/walking/crop_p1_17593_person0.jpg",
+        "md5": "9d9e88e6b8562ee7e3c052d3aef6e1a6",
+        "bytes": 12496
+      },
+      {
+        "file": "walking_032_crop_p1_05937_person0.jpg",
+        "source_entry": "train/walking/crop_p1_05937_person0.jpg",
+        "md5": "6af80320f2c22d2622e44b1a9d99bd2c",
+        "bytes": 22614
+      },
+      {
+        "file": "walking_033_crop_p1_29608_person0.jpg",
+        "source_entry": "train/walking/crop_p1_29608_person0.jpg",
+        "md5": "be5167cd5c56029581996175679b08ed",
+        "bytes": 19254
+      },
+      {
+        "file": "walking_034_crop_p1_00038_person0.jpg",
+        "source_entry": "train/walking/crop_p1_00038_person0.jpg",
+        "md5": "73c6ada3343a3c53482df1b95e57b668",
+        "bytes": 24250
+      },
+      {
+        "file": "walking_035_crop_p1_22673_person0.jpg",
+        "source_entry": "val/walking/crop_p1_22673_person0.jpg",
+        "md5": "210c62a47756965f89d8b8287dea5d22",
+        "bytes": 12072
+      },
+      {
+        "file": "walking_036_crop_p1_02645_person0.jpg",
+        "source_entry": "val/walking/crop_p1_02645_person0.jpg",
+        "md5": "4d9c2b5f98145ec564330ad3d21289ba",
+        "bytes": 18295
+      },
+      {
+        "file": "walking_037_crop_p1_20149_person0.jpg",
+        "source_entry": "train/walking/crop_p1_20149_person0.jpg",
+        "md5": "725ff2c442b9f41aafc7a0bdab66a180",
+        "bytes": 26809
+      },
+      {
+        "file": "walking_038_crop_p1_26846_person0.jpg",
+        "source_entry": "val/walking/crop_p1_26846_person0.jpg",
+        "md5": "eb849cb131c35b8e491fd58cb3bfc5bd",
+        "bytes": 15789
+      },
+      {
+        "file": "walking_039_crop_p1_10647_person0.jpg",
+        "source_entry": "train/walking/crop_p1_10647_person0.jpg",
+        "md5": "868a1297430f9c1729eb7214cebf8b80",
+        "bytes": 15529
+      },
+      {
+        "file": "walking_040_crop_p1_33675_person0.jpg",
+        "source_entry": "train/walking/crop_p1_33675_person0.jpg",
+        "md5": "3a62daf1f18ea0a54f6798601c61ef41",
+        "bytes": 21316
+      },
+      {
+        "file": "walking_041_crop_p1_17725_person0.jpg",
+        "source_entry": "train/walking/crop_p1_17725_person0.jpg",
+        "md5": "e3b077a7be98bd521ae75815c2da8a0b",
+        "bytes": 14501
+      },
+      {
+        "file": "walking_042_crop_p1_10884_person0.jpg",
+        "source_entry": "test/walking/crop_p1_10884_person0.jpg",
+        "md5": "997da4fc3afaf5320e65d4b09037ec6e",
+        "bytes": 16170
+      },
+      {
+        "file": "walking_043_crop_p1_30214_person0.jpg",
+        "source_entry": "train/walking/crop_p1_30214_person0.jpg",
+        "md5": "286d55dc3dffa80a7cdb09b76153816a",
+        "bytes": 21680
+      },
+      {
+        "file": "walking_044_crop_p1_28438_person0.jpg",
+        "source_entry": "val/walking/crop_p1_28438_person0.jpg",
+        "md5": "29b150347e68f5a53c54f6190e8d6d5d",
+        "bytes": 15961
+      },
+      {
+        "file": "walking_045_crop_p1_14262_person0.jpg",
+        "source_entry": "train/walking/crop_p1_14262_person0.jpg",
+        "md5": "e5986299d223c5d7e9010684d3bb900e",
+        "bytes": 13519
+      },
+      {
+        "file": "walking_046_crop_p1_06759_person0.jpg",
+        "source_entry": "train/walking/crop_p1_06759_person0.jpg",
+        "md5": "eb337be01f25dd1657d2625e9b4b839d",
+        "bytes": 14559
+      },
+      {
+        "file": "walking_047_crop_p1_11676_person0.jpg",
+        "source_entry": "train/walking/crop_p1_11676_person0.jpg",
+        "md5": "67d4f294c7ceb9a200c6a873e6be0bfe",
+        "bytes": 13695
+      },
+      {
+        "file": "walking_048_crop_p1_21416_person0.jpg",
+        "source_entry": "val/walking/crop_p1_21416_person0.jpg",
+        "md5": "de7ed720ca05adfb8f62e015b3b072fe",
+        "bytes": 28130
+      },
+      {
+        "file": "walking_049_crop_p1_19133_person0.jpg",
+        "source_entry": "train/walking/crop_p1_19133_person0.jpg",
+        "md5": "5fa4093fb3a1cb6801399ef9a5c5b591",
+        "bytes": 19607
+      },
+      {
+        "file": "walking_050_crop_p1_22554_person0.jpg",
+        "source_entry": "train/walking/crop_p1_22554_person0.jpg",
+        "md5": "96d619f1b57ad843bd1de2596bab5fe8",
+        "bytes": 12998
+      },
+      {
+        "file": "walking_051_crop_p1_25454_person0.jpg",
+        "source_entry": "train/walking/crop_p1_25454_person0.jpg",
+        "md5": "8160167ee64bcba553a72b4f8bc50e29",
+        "bytes": 20948
+      },
+      {
+        "file": "walking_052_crop_p1_30968_person0.jpg",
+        "source_entry": "test/walking/crop_p1_30968_person0.jpg",
+        "md5": "40e8fe1797462df74a4f7f2dc98c932d",
+        "bytes": 22567
+      },
+      {
+        "file": "walking_053_crop_p1_05172_person0.jpg",
+        "source_entry": "val/walking/crop_p1_05172_person0.jpg",
+        "md5": "b1025a1e741ec554990bfc639f3bf313",
+        "bytes": 20597
+      },
+      {
+        "file": "walking_054_crop_p1_16436_person0.jpg",
+        "source_entry": "train/walking/crop_p1_16436_person0.jpg",
+        "md5": "575324bc8f40535bbec9378b71823328",
+        "bytes": 15133
+      },
+      {
+        "file": "walking_055_crop_p1_06947_person0.jpg",
+        "source_entry": "train/walking/crop_p1_06947_person0.jpg",
+        "md5": "15361c9cb6a681b5f8aedc1b32a236cd",
+        "bytes": 13624
+      },
+      {
+        "file": "walking_056_crop_p1_30235_person0.jpg",
+        "source_entry": "train/walking/crop_p1_30235_person0.jpg",
+        "md5": "012a7c8a077876021ace2e809d21d268",
+        "bytes": 14106
+      },
+      {
+        "file": "walking_057_crop_p1_01779_person0.jpg",
+        "source_entry": "val/walking/crop_p1_01779_person0.jpg",
+        "md5": "66ff516a269fc5264aa0dff03c80ff7d",
+        "bytes": 14914
+      },
+      {
+        "file": "walking_058_crop_p1_15510_person0.jpg",
+        "source_entry": "train/walking/crop_p1_15510_person0.jpg",
+        "md5": "7ce189fb434d932173a5cb6fada093d6",
+        "bytes": 21170
+      },
+      {
+        "file": "walking_059_crop_p1_28561_person0.jpg",
+        "source_entry": "val/walking/crop_p1_28561_person0.jpg",
+        "md5": "5e36d4879fd8e5efadaf21c175db9285",
+        "bytes": 13599
+      },
+      {
+        "file": "walking_060_crop_p1_14360_person0.jpg",
+        "source_entry": "train/walking/crop_p1_14360_person0.jpg",
+        "md5": "e8f2c560b29de2a5b8759873ad6b800c",
+        "bytes": 25305
+      },
+      {
+        "file": "walking_061_crop_p1_25750_person0.jpg",
+        "source_entry": "train/walking/crop_p1_25750_person0.jpg",
+        "md5": "1dc8de4fa1cf18eb247c8934e84e8c80",
+        "bytes": 16523
+      },
+      {
+        "file": "walking_062_crop_p1_12198_person0.jpg",
+        "source_entry": "train/walking/crop_p1_12198_person0.jpg",
+        "md5": "84c408d2c3ed807ce78d851d45a755c8",
+        "bytes": 15021
+      },
+      {
+        "file": "walking_063_crop_p1_27375_person0.jpg",
+        "source_entry": "train/walking/crop_p1_27375_person0.jpg",
+        "md5": "b13df322eb089cd4d1979c957f147ccc",
+        "bytes": 28712
+      },
+      {
+        "file": "walking_064_crop_p1_18349_person0.jpg",
+        "source_entry": "val/walking/crop_p1_18349_person0.jpg",
+        "md5": "217c124137fb1da7cd59d1344d77258a",
+        "bytes": 18963
+      },
+      {
+        "file": "walking_065_crop_p1_31682_person0.jpg",
+        "source_entry": "train/walking/crop_p1_31682_person0.jpg",
+        "md5": "336c7b71b47e875e9f88a442d0c6a258",
+        "bytes": 13409
+      },
+      {
+        "file": "walking_066_crop_p1_02734_person0.jpg",
+        "source_entry": "train/walking/crop_p1_02734_person0.jpg",
+        "md5": "5a432a20c2b114e510038543c794fb26",
+        "bytes": 15798
+      },
+      {
+        "file": "walking_067_crop_p1_04311_person0.jpg",
+        "source_entry": "test/walking/crop_p1_04311_person0.jpg",
+        "md5": "14611e21673120276b76f246978f9a4f",
+        "bytes": 21950
+      },
+      {
+        "file": "walking_068_crop_p1_08317_person0.jpg",
+        "source_entry": "train/walking/crop_p1_08317_person0.jpg",
+        "md5": "eb02d2ba01b2860888ac8c70787d94b7",
+        "bytes": 18245
+      },
+      {
+        "file": "walking_069_crop_p1_22990_person0.jpg",
+        "source_entry": "train/walking/crop_p1_22990_person0.jpg",
+        "md5": "4454bb9416c50910fc789e8f839f379c",
+        "bytes": 14152
+      },
+      {
+        "file": "walking_070_crop_p1_32117_person0.jpg",
+        "source_entry": "test/walking/crop_p1_32117_person0.jpg",
+        "md5": "9ba31b33970ad419219215a3c48670f1",
+        "bytes": 14571
+      },
+      {
+        "file": "walking_071_crop_p1_00384_person0.jpg",
+        "source_entry": "train/walking/crop_p1_00384_person0.jpg",
+        "md5": "86ab00e70ef63f21f9b91dc66cb29e7c",
+        "bytes": 30901
+      },
+      {
+        "file": "walking_072_crop_p1_20603_person0.jpg",
+        "source_entry": "val/walking/crop_p1_20603_person0.jpg",
+        "md5": "0ec076b04af789a07ba9ce2a9b00e43e",
+        "bytes": 16220
+      },
+      {
+        "file": "walking_073_crop_p1_09229_person0.jpg",
+        "source_entry": "val/walking/crop_p1_09229_person0.jpg",
+        "md5": "65da5cf8b121adfbb106b1bbf0fa7e15",
+        "bytes": 21114
+      },
+      {
+        "file": "walking_074_crop_p1_28353_person0.jpg",
+        "source_entry": "train/walking/crop_p1_28353_person0.jpg",
+        "md5": "0eecf0ec6e689dfe8171e35672fcf029",
+        "bytes": 13041
+      },
+      {
+        "file": "walking_075_crop_p1_30817_person0.jpg",
+        "source_entry": "train/walking/crop_p1_30817_person0.jpg",
+        "md5": "3e7b00ad2e6ec630dffcbb5161d363e8",
+        "bytes": 15896
+      },
+      {
+        "file": "walking_076_crop_p1_16369_person0.jpg",
+        "source_entry": "test/walking/crop_p1_16369_person0.jpg",
+        "md5": "40f091eff4e74d358b3bf876a0947943",
+        "bytes": 17950
+      },
+      {
+        "file": "walking_077_crop_p1_00749_person0.jpg",
+        "source_entry": "test/walking/crop_p1_00749_person0.jpg",
+        "md5": "9a0f63e82e24d7571a1a6eb2909da48e",
+        "bytes": 13930
+      },
+      {
+        "file": "walking_078_crop_p1_32694_person0.jpg",
+        "source_entry": "train/walking/crop_p1_32694_person0.jpg",
+        "md5": "44a12d6aa4bf950fd527f6a11e7128db",
+        "bytes": 21907
+      },
+      {
+        "file": "walking_079_crop_p1_24258_person0.jpg",
+        "source_entry": "train/walking/crop_p1_24258_person0.jpg",
+        "md5": "14b0152614244bae5963786c332e2cdb",
+        "bytes": 16938
+      },
+      {
+        "file": "walking_080_crop_p1_00455_person0.jpg",
+        "source_entry": "train/walking/crop_p1_00455_person0.jpg",
+        "md5": "82f774eed06a752de429aea38996f32a",
+        "bytes": 12865
+      },
+      {
+        "file": "walking_081_crop_p1_27923_person0.jpg",
+        "source_entry": "train/walking/crop_p1_27923_person0.jpg",
+        "md5": "967c82deb1b250be3b9a0c99d974d135",
+        "bytes": 20693
+      },
+      {
+        "file": "walking_082_crop_p1_20054_person0.jpg",
+        "source_entry": "train/walking/crop_p1_20054_person0.jpg",
+        "md5": "183321263f87903187318709e1a2b712",
+        "bytes": 16637
+      },
+      {
+        "file": "walking_083_crop_p1_25148_person0.jpg",
+        "source_entry": "train/walking/crop_p1_25148_person0.jpg",
+        "md5": "a37179b1853eca2e98948656e74abd18",
+        "bytes": 14800
+      },
+      {
+        "file": "walking_084_crop_p1_04250_person0.jpg",
+        "source_entry": "train/walking/crop_p1_04250_person0.jpg",
+        "md5": "785e1d950386025112b04cedc4e163af",
+        "bytes": 22599
+      },
+      {
+        "file": "walking_085_crop_p1_10006_person0.jpg",
+        "source_entry": "train/walking/crop_p1_10006_person0.jpg",
+        "md5": "36c38c52ad2d724a20a01d29aeeaa958",
+        "bytes": 12266
+      },
+      {
+        "file": "walking_086_crop_p1_26850_person0.jpg",
+        "source_entry": "train/walking/crop_p1_26850_person0.jpg",
+        "md5": "08807d5e1bd7b5006dee7bed7e549a75",
+        "bytes": 22295
+      },
+      {
+        "file": "walking_087_crop_p1_32581_person0.jpg",
+        "source_entry": "val/walking/crop_p1_32581_person0.jpg",
+        "md5": "aebfb7ef43db2b99cd54d52fe2de8990",
+        "bytes": 16365
+      },
+      {
+        "file": "walking_088_crop_p1_15447_person0.jpg",
+        "source_entry": "val/walking/crop_p1_15447_person0.jpg",
+        "md5": "1f73e444250caffd5a755b105f5ee5c4",
+        "bytes": 27530
+      },
+      {
+        "file": "walking_089_crop_p1_07175_person0.jpg",
+        "source_entry": "train/walking/crop_p1_07175_person0.jpg",
+        "md5": "94a9f986292161d71b9b7153be7a4f87",
+        "bytes": 22289
+      },
+      {
+        "file": "walking_090_crop_p1_23072_person0.jpg",
+        "source_entry": "train/walking/crop_p1_23072_person0.jpg",
+        "md5": "0376a0be3501ef79c16ec3ea9958777f",
+        "bytes": 19271
+      },
+      {
+        "file": "walking_091_crop_p1_24323_person0.jpg",
+        "source_entry": "test/walking/crop_p1_24323_person0.jpg",
+        "md5": "c8a0bbd6cbb8a978fae587587ca827e9",
+        "bytes": 15784
+      },
+      {
+        "file": "walking_092_crop_p1_20913_person0.jpg",
+        "source_entry": "val/walking/crop_p1_20913_person0.jpg",
+        "md5": "df0bd0c45d18fa284d35c052ede50ac2",
+        "bytes": 15742
+      },
+      {
+        "file": "walking_093_crop_p1_31014_person0.jpg",
+        "source_entry": "test/walking/crop_p1_31014_person0.jpg",
+        "md5": "91c34ee8946ccc112dc92a444ffd2678",
+        "bytes": 12498
+      },
+      {
+        "file": "walking_094_crop_p1_09152_person0.jpg",
+        "source_entry": "val/walking/crop_p1_09152_person0.jpg",
+        "md5": "afd5e3521cb055ab642b6a754a090edb",
+        "bytes": 22274
+      },
+      {
+        "file": "walking_095_crop_p1_00345_person0.jpg",
+        "source_entry": "test/walking/crop_p1_00345_person0.jpg",
+        "md5": "0f95b87bdc88fb7f9636cdc252a8419c",
+        "bytes": 14088
+      },
+      {
+        "file": "walking_096_crop_p1_03824_person0.jpg",
+        "source_entry": "val/walking/crop_p1_03824_person0.jpg",
+        "md5": "5fc7e620ab4656e7152a3c4d1c46c4f6",
+        "bytes": 12357
+      },
+      {
+        "file": "walking_097_crop_p1_23707_person0.jpg",
+        "source_entry": "train/walking/crop_p1_23707_person0.jpg",
+        "md5": "9d41ede2ab9fdadc58ea2b2f6735d97c",
+        "bytes": 14100
+      },
+      {
+        "file": "walking_098_crop_p1_27184_person0.jpg",
+        "source_entry": "val/walking/crop_p1_27184_person0.jpg",
+        "md5": "76d8b2c26ae0b8c84a8a88fc4ca44611",
+        "bytes": 18826
+      },
+      {
+        "file": "walking_099_crop_p1_11986_person0.jpg",
+        "source_entry": "train/walking/crop_p1_11986_person0.jpg",
+        "md5": "ea463b4f7ce80e7cbc58592b28b7c71d",
+        "bytes": 18537
+      },
+      {
+        "file": "walking_100_crop_p1_09039_person0.jpg",
+        "source_entry": "val/walking/crop_p1_09039_person0.jpg",
+        "md5": "62d50af83efec8ae937cb8b5ee3f1434",
+        "bytes": 28314
+      }
+    ]
+  }
+}

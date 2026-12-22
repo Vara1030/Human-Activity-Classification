@@ -1,0 +1,813 @@
+{
+  "class_names": [
+    "standing",
+    "walking"
+  ],
+  "val_ratio": 0.2,
+  "seed": 42,
+  "skipped_duplicates": 0,
+  "train": [
+    {
+      "path": "dataset/standing/standing_055_crop_p1_26856_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_076_crop_p1_16369_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_079_crop_p1_04556_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_001_crop_p1_29495_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_059_crop_p1_28561_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_086_crop_p1_26850_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_017_crop_p1_23570_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_044_crop_p1_03493_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_074_crop_p1_18164_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_058_crop_p1_12398_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_076_crop_p1_11488_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_028_crop_p1_08251_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_002_crop_p1_31273_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_032_crop_p1_05937_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_064_crop_p1_18349_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_008_crop_p1_06479_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_014_crop_p1_08343_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_095_crop_p1_14598_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_009_crop_p1_05337_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_025_crop_p1_01317_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_091_crop_p1_11131_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_065_crop_p1_22439_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_094_crop_p1_09152_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_060_crop_p1_14360_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_092_crop_p1_20913_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_016_crop_p1_11946_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_080_crop_p1_14174_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_001_crop_p1_31414_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_056_crop_p1_30235_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_067_crop_p1_04311_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_019_crop_p1_05874_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_014_crop_p1_08139_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_070_crop_p1_32117_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_027_crop_p1_26752_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_077_crop_p1_00749_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_100_crop_p1_19945_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_007_crop_p1_10926_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_027_crop_p1_04177_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_012_crop_p1_07783_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_020_crop_p1_00244_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_054_crop_p1_16436_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_058_crop_p1_15510_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_021_crop_p1_24674_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_013_crop_p1_17939_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_040_crop_p1_13200_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_010_crop_p1_28613_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_100_crop_p1_09039_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_050_crop_p1_22554_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_096_crop_p1_20856_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_061_crop_p1_25750_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_063_crop_p1_00396_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_047_crop_p1_11676_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_046_crop_p1_06675_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_090_crop_p1_23072_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_059_crop_p1_28924_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_045_crop_p1_12199_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_011_crop_p1_32249_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_082_crop_p1_20353_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_097_crop_p1_26433_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_049_crop_p1_28300_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_045_crop_p1_14262_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_080_crop_p1_00455_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_029_crop_p1_34366_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_051_crop_p1_19909_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_041_crop_p1_04766_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_033_crop_p1_12759_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_078_crop_p1_32694_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_025_crop_p1_01520_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_063_crop_p1_27375_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_073_crop_p1_17379_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_089_crop_p1_31620_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_037_crop_p1_17568_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_026_crop_p1_21682_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_066_crop_p1_02734_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_077_crop_p1_10392_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_047_crop_p1_00090_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_093_crop_p1_31014_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_081_crop_p1_00658_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_010_crop_p1_26328_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_075_crop_p1_30817_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_056_crop_p1_11176_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_034_crop_p1_27055_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_016_crop_p1_23104_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_095_crop_p1_00345_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_084_crop_p1_04250_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_050_crop_p1_23790_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_057_crop_p1_19247_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_083_crop_p1_25148_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_094_crop_p1_07947_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_022_crop_p1_09120_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_068_crop_p1_20602_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_069_crop_p1_22990_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_078_crop_p1_22008_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_071_crop_p1_00384_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_070_crop_p1_12652_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_057_crop_p1_01779_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_055_crop_p1_06947_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_009_crop_p1_11270_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_006_crop_p1_19874_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_042_crop_p1_26153_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_099_crop_p1_20737_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_046_crop_p1_06759_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_086_crop_p1_13770_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_039_crop_p1_09621_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_015_crop_p1_33548_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_032_crop_p1_02968_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_043_crop_p1_30214_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_060_crop_p1_10301_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_087_crop_p1_32581_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_013_crop_p1_19665_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_003_crop_p1_13761_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_089_crop_p1_07175_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_011_crop_p1_01019_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_048_crop_p1_04604_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_067_crop_p1_19621_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_042_crop_p1_10884_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_031_crop_p1_23568_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_026_crop_p1_03838_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_084_crop_p1_02873_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_054_crop_p1_06161_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_049_crop_p1_19133_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_090_crop_p1_19788_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_051_crop_p1_25454_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_079_crop_p1_24258_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_099_crop_p1_11986_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_029_crop_p1_29271_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_005_crop_p1_29309_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_004_crop_p1_24075_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_023_crop_p1_13860_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_017_crop_p1_24193_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_035_crop_p1_14239_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_019_crop_p1_11919_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_065_crop_p1_31682_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_024_crop_p1_13711_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_038_crop_p1_26846_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_036_crop_p1_25152_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_053_crop_p1_05172_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_004_crop_p1_02973_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_074_crop_p1_28353_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_018_crop_p1_19372_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_071_crop_p1_21680_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_088_crop_p1_15447_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_098_crop_p1_02294_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_020_crop_p1_29565_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_040_crop_p1_33675_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_039_crop_p1_10647_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_036_crop_p1_02645_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_031_crop_p1_17593_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_091_crop_p1_24323_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_062_crop_p1_13542_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_043_crop_p1_16507_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_066_crop_p1_08790_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_085_crop_p1_10006_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_030_crop_p1_22530_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_069_crop_p1_10848_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_018_crop_p1_10002_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_068_crop_p1_08317_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_082_crop_p1_20054_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_052_crop_p1_30968_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_006_crop_p1_25706_person0.jpg",
+      "label": 1
+    }
+  ],
+  "val": [
+    {
+      "path": "dataset/standing/standing_038_crop_p1_12634_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_041_crop_p1_17725_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_096_crop_p1_03824_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_097_crop_p1_23707_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_024_crop_p1_13842_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_005_crop_p1_12386_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_030_crop_p1_13371_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_081_crop_p1_27923_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_062_crop_p1_12198_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_087_crop_p1_14468_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_008_crop_p1_07146_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_098_crop_p1_27184_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_002_crop_p1_09687_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_028_crop_p1_18678_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_092_crop_p1_19212_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_015_crop_p1_00921_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_072_crop_p1_20603_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_053_crop_p1_06504_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_088_crop_p1_04917_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_035_crop_p1_22673_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_072_crop_p1_10252_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_048_crop_p1_21416_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_023_crop_p1_17113_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_007_crop_p1_22293_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_044_crop_p1_28438_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_073_crop_p1_09229_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/walking/walking_012_crop_p1_09994_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_085_crop_p1_22081_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_034_crop_p1_00038_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_021_crop_p1_15342_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_037_crop_p1_20149_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_093_crop_p1_19341_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_075_crop_p1_19151_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_083_crop_p1_19160_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_061_crop_p1_15035_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_003_crop_p1_14664_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_064_crop_p1_21754_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/standing/standing_052_crop_p1_09932_person0.jpg",
+      "label": 0
+    },
+    {
+      "path": "dataset/walking/walking_033_crop_p1_29608_person0.jpg",
+      "label": 1
+    },
+    {
+      "path": "dataset/standing/standing_022_crop_p1_06349_person0.jpg",
+      "label": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Human Activity Classification - Validation Evaluation Report
+================================================================
+
+Model Path: C:\Users\vara\.gemini\antigravity\scratch\Human_Activity_Classification\models\human_activity_model.keras
+Train Samples: 160
+Validation Samples: 40
+Accuracy: 80.00%
+ROC-AUC: 0.8800
+
+              precision    recall  f1-score   support
+
+    STANDING     0.7727    0.8500    0.8095        20
+     WALKING     0.8333    0.7500    0.7895        20
+
+    accuracy                         0.8000        40
+   macro avg     0.8030    0.8000    0.7995        40
+weighted avg     0.8030    0.8000    0.7995        40
+
+Confusion Matrix (rows=Actual [STANDING, WALKING], cols=Predicted):
+[[17  3]
+ [ 5 15]]
